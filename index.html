@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Block Workshop: math games for second graders</title>
+  <meta name="description" content="Math games for second graders. Build numbers with blocks, fill ten frames, hop along number lines and solve story problems.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#app" id="skipLink">Skip to content</a>
+
+  <header class="top">
+    <a class="brand" href="#/" aria-label="Block Workshop home">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <rect x="3" y="3" width="42" height="42" rx="11" fill="#FFC933"/>
+        <path d="M3 34h42v0a11 11 0 0 1-11 11H14A11 11 0 0 1 3 34z" fill="#D9A400"/>
+        <circle cx="17" cy="20" r="3.4" fill="#26215C"/>
+        <circle cx="31" cy="20" r="3.4" fill="#26215C"/>
+        <path d="M16 28q8 7 16 0" fill="none" stroke="#26215C" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span>Block Workshop</span>
+    </a>
+    <nav aria-label="Main">
+      <span class="chip" id="starTotal" title="Stars you have earned">★ 0</span>
+      <button class="iconbtn" id="soundBtn" type="button" aria-pressed="true" aria-label="Sound effects" title="Sound effects">🎵</button>
+      <button class="iconbtn" id="readBtn" type="button" aria-pressed="false" aria-label="Read each question out loud automatically" title="Read each question out loud">🗣️</button>
+      <a class="navlink" href="#/grownups">For grown-ups</a>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <noscript><p class="noscript">This site needs JavaScript to run the games. Please turn it on and reload.</p></noscript>
+  </main>
+
+  <footer class="foot">
+    <p>Your stars are saved on this device only. No accounts, no ads.</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
